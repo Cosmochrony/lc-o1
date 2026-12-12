@@ -7,9 +7,10 @@ This repository contains the source of the paper
 
 ## Overview
 
-The Lorentz-capacity programme studies relativistic kinematics from the bounded
-Born-Infeld capacity budget of admissible projection on
-$\mathrm{Heis}_3(\mathbb{Z}/q\mathbb{Z})$. The technical note
+The Lorentz-capacity programme studies relativistic kinematics from the quadratic
+capacity budget of admissible projection on
+$\mathrm{Heis}_3(\mathbb{Z}/q\mathbb{Z})$, a hypothesis motivated by the capacity axiom [A-cap] but not
+derived from it. The technical note
 `Beau2026n` and the temporal residual paper `Beau2026tp` give, under a quadratic budget hypothesis and the
 identifications stated there, the projective temporal capacity
 
